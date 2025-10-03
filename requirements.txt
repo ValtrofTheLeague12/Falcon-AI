@@ -1,0 +1,10 @@
+colorama
+langchain_openai
+langchain_chroma
+langchain_ollama
+dotenv
+halo
+rich
+langchain_community
+chromadb
+pypdf

@@ -1,0 +1,26 @@
+sed -i "s/enabled=1/enable=0/g"; => global
+=> insert
+enabled = 0
+gpgcheck = 0
+baseurl = ""
+name =""
+id with two brackets [];
+rpm -q
+rpm -ql 
+rpm -qi
+locate /usr/bin/podman
+if [-z $(locate /usr/bin/podman)]; do
+echo "not found !!!";
+chown -R user1:user
+systemctl stop podman
+then delete it in case it ran
+=> extending an lvm :
+lvextend -L <specify size> <path to disk> -r (for resizing file system) (need to understand the math behind it)
+lvreduce -L <specify size> <path to disk> -r (for resizing file system)
+you cannot reduce an xfs system 
+TAILLE OF REDUCE / LENGHT OF PE => to find out how many pe it takes
+sudo fdisk /dev/sdb
+=> n -> e -> taille -> w
+sudo fdisk /dev/sdb
+n -> l -> taille -> w 
+lsblk for verification  

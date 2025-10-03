@@ -1,0 +1,54 @@
+---------------- [OPENAI] ----------------
+OpenAI Model Inforamtion:
+Model
+    architecture        proprietary (GPT-4o)
+    parameters          not disclosed
+    context length      128000
+    embedding length    not disclosed
+    quantization        not applicable (API-based)
+
+Capabilities
+    chat/completion
+    vision (image input)
+    function calling
+    JSON mode
+    embeddings (optional)
+    multilingual
+
+Parameters
+    temperature          0.0 – 2.0 (default: 1.0)
+    top_p                0.0 – 1.0 (default: 1.0)
+    max_tokens           up to ~4096 per response
+    stop                 ["string1", "string2", ...]
+    frequency_penalty    -2.0 – 2.0 (default: 0.0)
+    presence_penalty     -2.0 – 2.0 (default: 0.0)
+    seed                 integer (for reproducibility)
+    stream               true / false
+    response_format      "text" or "json"
+    tool_choice          "auto", "none", or specific tool
+
+License
+    OpenAI API Terms of Use
+    Model release: May 13, 2024
+
+---------- [LLAMA3] ------------------
+Ollama modele llama3:
+Model
+    architecture        llama
+    parameters          8.0B
+    context length      8192
+    embedding length    4096
+    quantization        Q4_0
+
+  Capabilities
+    completion
+
+  Parameters
+    num_keep    24
+    stop        "<|start_header_id|>"
+    stop        "<|end_header_id|>"
+    stop        "<|eot_id|>"
+
+  License
+    META LLAMA 3 COMMUNITY LICENSE AGREEMENT
+    Meta Llama 3 Version Release Date: April 18, 2024
